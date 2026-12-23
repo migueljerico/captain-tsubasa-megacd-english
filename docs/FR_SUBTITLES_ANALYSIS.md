@@ -1,5 +1,9 @@
 # Análisis de la versión francesa v0.9 (subtítulos de cinemáticas) — 23/12/2026
 
+> **Estado (23/12/2026): documento de referencia. La v1.0 publicada NO incluye
+> subtítulos en inglés en los vídeos/cinemáticas; añadirlos queda pendiente
+> para una versión posterior (v1.1).**
+
 **Fuentes analizadas (offline):**
 - `Captain Tsubasa (Traduit en FR v0.9).chd` (raíz) y
   `Downloads/[TRAD]_Captain Tsubasa (Traduit en FR v0.9).zip` (mismo CHD).

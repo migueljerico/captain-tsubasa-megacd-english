@@ -273,6 +273,10 @@ automática** en los verificadores.
   `d2183a67202d1412c156821469890c4a`, `English 1.0`); archivo del intento
   fallido: `old/Captain Tsubasa (English 1.0 outro-fail 2026-12-22)` (Track 1
   `5659d74f…`, CUE `41f9ea7f…`).
+- **Confirmación EmuHawk (23/12/2026)**: el usuario probó el build
+  `00049706713634e7b008ef025082723d` y confirmó que **el outro ya funciona
+  perfecto** desde el cheat de galería. Queda pendiente la prueba en hardware
+  real tras grabar el CUE/BIN corregido.
 
 ---
 
@@ -305,6 +309,11 @@ automática** en los verificadores.
 - **Build afectado**: todos los builds anteriores (incluido `English 1.0
   pre-outro` `a7026f55…` y el intento `outro-fail` `5659d74f…`). Corregido en
   Track 1 `00049706713634e7b008ef025082723d`.
+- **Estado hardware real (23/12/2026)**: pendiente de confirmación por el
+  usuario tras grabar el CUE/BIN corregido; en EmuHawk el juego y el outro
+  están confirmados. La versión v1.0 se publica con los EDC/ECC validados
+  offline (320 sectores Mode 1) y se documenta la prueba en hardware como
+  pendiente.
 
 ---
 
