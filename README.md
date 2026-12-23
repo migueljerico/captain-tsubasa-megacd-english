@@ -62,7 +62,7 @@ asset en [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-engli
 | :--- | :--- |
 | Copyright inicial (5 líneas) | ✅ Traducido |
 | Tarjetas de la intro (Tsubasa, Misaki, Katagiri, Mikami, Roberto, Misugi, Matsuyama, Ishizaki, Sanae, Wakashimazu, Wakabayashi, Hyuga, `原作`) | ✅ Traducidas |
-| Logo del título y PUSH START | ✅ Subtítulo `CAPTAIN TSUBASA` integrado sobre el logo original |
+| Logo del título y PUSH START | ✅ **Versión propia basada en el logo de 2018**: se toma como referencia el logo inglés de 2018 (`CAPTAIN TSUBASA` con contorno) y se reinterpreta para Mega CD, añadiendo `CAPTAIN TSUBASA` bajo el logo japonés original con la paleta/colores del juego (negro + azul `(0,0,204)` en el título; letras propias `letras_v2` con contorno gris en PUSH START), sin pegar el logo de 2018 ni cambiar la paleta original. `PUSH START BUTTON` ya era inglés original. |
 | Menús, opciones, ayuda y confirmaciones (SSTART/COMSEL) | ✅ Traducidos |
 | Nombres de jugadores y equipos (`ALL_PSD`, 672 nombres activos) | ✅ Romanizados a 6 letras |
 | Guion completo (`ALL_DATA`/`ALL_DAT2`): historia, comentarios y gritos | ✅ Traducido |
@@ -76,6 +76,25 @@ asset en [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-engli
 | EDC/ECC de los sectores Mode 1 modificados | ✅ 320 sectores recalculados y validados |
 | Audio | ✅ Pistas 2 y 3 originales sin modificar (CUE+BIN) |
 | Subtítulos en vídeos/cinemáticas | ⏳ **Pendiente para v1.1** (ver notas) |
+
+### Logo del título y PUSH START
+
+El logo japonés original del juego no lleva subtítulo en inglés. Para la
+traducción se partió como **referencia** del logo inglés de 2018
+(`assets/captain_tsubasa_logo.png`, seeklogo 519841, con `CAPTAIN TSUBASA` y
+contorno), pero **no se copió**: se hizo una **versión propia** adaptada al
+Mega CD:
+
+- **Pantalla de título:** conversión/reinterpretación del logo de 2018 para que
+  aparezca `CAPTAIN TSUBASA` bajo el logo japonés, usando solo la paleta e
+  índices existentes en la pantalla (letras negras con contorno azul
+  `(0,0,204)`, fondo blanco sin grises ni dithering). El dibujo japonés,
+  Tsubasa, la pared, `START/OPTION` y `TRANSLATED BY @MIGUELJERICO` quedan
+  intactos.
+- **PUSH START:** se conserva el logo japonés original y se añade debajo
+  `CAPTAIN TSUBASA` con letras propias (`letras_v2`, contorno gris
+  `170,170,170`, 120×16 px en x=67–186, y=73–88), sin tocar logo, brazo ni
+  pelo. `PUSH START BUTTON` ya era inglés original.
 
 ---
 
