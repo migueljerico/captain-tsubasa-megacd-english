@@ -57,7 +57,6 @@ a otro alojamiento.
 ### Screenshots to attach
 
 - `docs/screen_roster_logo.png` — ROSTER logo and team lineup (EmuHawk)
-- `docs/screen_levelup.png` — LEVEL UP HERE! (EmuHawk)
 - `docs/screen_match_came.png` — match commentary (EmuHawk)
 - `docs/title_logo.png` — title logo before/after (render)
 - `docs/preload_screens.png` — loading screens (render)
@@ -91,7 +90,6 @@ a otro alojamiento.
 Non-official English translation of [i]Captain Tsubasa[/i] for Sega Mega CD / Sega CD.
 
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/screen_roster_logo.png[/img]
-[img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/screen_levelup.png[/img]
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/screen_match_came.png[/img]
 
 [b]What is translated[/b]

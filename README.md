@@ -100,13 +100,9 @@ verificación offline contra los datos reales del disco:
 
 ### En juego (EmuHawk)
 
-| ROSTER: logo y listado de equipo | LEVEL UP HERE! |
+| ROSTER: logo y listado de equipo | Comentario de partido |
 | :---: | :---: |
-| ![ROSTER](docs/screen_roster_logo.png) | ![LEVEL UP](docs/screen_levelup.png) |
-
-| Comentario de partido |
-| :---: |
-| ![SAKAI CAME](docs/screen_match_came.png) |
+| ![ROSTER](docs/screen_roster_logo.png) | ![SAKAI CAME](docs/screen_match_came.png) |
 
 ### Intro y título
 
