@@ -174,8 +174,8 @@ Download patch
 
 ## Download
 
-- **Full pre-patched CUE+BIN (ZIP, GitHub):**
-  https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/download/v1.0/Captain.Tsubasa.English.1.0.Mega.CD.zip
+- **Full pre-patched CUE+BIN (ZIP, Mega):**
+  https://mega.nz/file/jDJTDD5D#mziwI829bnpbySKG_5qO8Zte3U-IqSAg67Yi04Xg-ZE
 - **ZIP MD5:** bb590cd37ef264cc0b9ac9a41d732cee (106,010,376 B; CUE + Track 1/2/3)
 - **Track 1 MD5 (patched):** 00049706713634e7b008ef025082723d
 - **CUE MD5:** d2183a67202d1412c156821469890c4a
