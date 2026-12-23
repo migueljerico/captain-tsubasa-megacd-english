@@ -14,6 +14,8 @@
 
 **Modelo de trabajo:** DeepSeek V4.1 Flash 1214.
 
+**Créditos de la versión francesa:** LG30 / Team Delta Island (traducción, hack, conversión y patcher, v0.9 BETA).
+
 ---
 
 ## 1. Formato del parche francés (`patch.bin`, magic `CTFR`)
@@ -116,10 +118,3 @@ subtítulos en cada bloque CNM** y un **motor de subtítulos en SSTART**.
   el guion existente `ALL_DATA`/`ALL_DAT2` si coinciden las escenas).
 
 ---
-
-## 3. Relación con el fallo de hardware real
-
-El parche francés recalcula EDC/ECC (`fixSector`) en cada sector tocado. Nuestro
-`build_final_disc.py` anterior **no lo hacía**: los 213/215 sectores parcheados
-(y 107 heredados de `Save Select 2`) tenían EDC/ECC inválidos. Corregido el
-23/12 con `tools/cd_ecc.py` (ver `docs/REGRESIONES.md` R9).

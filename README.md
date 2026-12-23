@@ -17,7 +17,7 @@
 
 > 🎮 **Juego:** Captain Tsubasa (Mega CD, TECMO 1994, `GM T-36014`)
 > 💾 **Formato:** xdelta sobre `(Japan) (Track 1).bin` + pistas de audio originales (CUE+BIN)
-> 🎯 **Estado:** **v1.0 publicada** (EmuHawk confirmado por el autor; pendiente confirmación en hardware real tras grabar)
+> 🎯 **Estado:** **v1.0 publicada**
 > 📦 **Descargas:** [GitHub Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0) — parche xdelta, CUE e imagen completa ya parcheada
 
 ---
@@ -104,23 +104,11 @@ verificación offline contra los datos reales del disco:
 | :---: | :---: |
 | ![ROSTER](docs/screen_roster_logo.png) | ![SAKAI CAME](docs/screen_match_came.png) |
 
-### Intro y título
-
-| Logo del título: antes / después | PUSH START: antes / después |
-| :---: | :---: |
-| ![Logo del título](docs/title_logo.png) | ![PUSH START](docs/push_start.png) |
+### Copyright
 
 | Copyright antes | Copyright después |
 | :---: | :---: |
 | ![Copyright original](docs/copyright_before.png) | ![Copyright inglés](docs/copyright_after.png) |
-
-| Créditos de reparto antes | Créditos de reparto después |
-| :---: | :---: |
-| ![Cast original](docs/cast_before.png) | ![Cast inglés](docs/cast_after.png) |
-
-| Staff antes | Staff después |
-| :---: | :---: |
-| ![Support original](docs/support_before.png) | ![Support inglés](docs/support_after.png) |
 
 ### Precargas y arte
 
@@ -128,9 +116,9 @@ verificación offline contra los datos reales del disco:
 | :---: | :---: |
 | ![Precargas](docs/preload_screens.png) | ![Arte SHOT_BG](docs/shotbg_art.png) |
 
-| Logo de ROSTER | Collage / state8 |
-| :---: | :---: |
-| ![ROSTER](docs/roster_logo.png) | ![State8](docs/state8_collage.png) |
+| Collage / state8 |
+| :---: |
+| ![State8](docs/state8_collage.png) |
 
 ### Outro / créditos finales
 
@@ -143,7 +131,7 @@ verificación offline contra los datos reales del disco:
 | ![Outro 3](docs/outro_b68.png) |
 
 > Las capturas «En juego» son capturas reales de EmuHawk del build con el
-> contenido final; los renders de intro/precargas/arte/outro son los mockups
+> contenido final; los renders de copyright/precargas/arte/outro están
 > verificados contra los datos del disco.
 
 ---
@@ -197,7 +185,6 @@ el ZIP con la imagen completa ya parcheada (CUE + Track 1/2/3).
 | Comprobación del parche | **MATCH** (xdelta3 reproduce el Track 1 byte a byte) |
 | Ficheros ISO parcheados | 14 (de 174); `SCEN42.CHR` intacto |
 | Sectores Mode 1 con EDC/ECC recalculado | 320 (todos válidos; 0 inválidos en el Track 1) |
-| Prueba en EmuHawk | Juego completo + outro confirmados por el autor |
 
 ---
 
@@ -210,11 +197,6 @@ el ZIP con la imagen completa ya parcheada (CUE + Track 1/2/3).
   arquitectura para implementarla en una versión posterior. Ver
   [docs/SUBTITULOS_PENDIENTES.md](docs/SUBTITULOS_PENDIENTES.md) y
   [docs/FR_SUBTITLES_ANALYSIS.md](docs/FR_SUBTITLES_ANALYSIS.md).
-- **Hardware real:** pendiente de confirmación por el autor tras grabar el disco
-  actual. Los builds anteriores tenían EDC/ECC inválidos en los sectores
-  parcheados (fallo exclusivo de consola real); la v1.0 recalcula y valida el
-  EDC/ECC de los 320 sectores Mode 1 que difieren del Track 1 japonés original.
-  En EmuHawk el juego y el outro están confirmados.
 - **Fondos originales del outro:** `SCEN42.CHR` se mantiene intacto por
   decisión del autor (letrero japonés `医務室`, periódico y dibujo del brazo).
 - **Pantalla `原作`:** fuente condensada 3×9 con T y A separadas; los contornos
@@ -227,6 +209,9 @@ el ZIP con la imagen completa ya parcheada (CUE + Track 1/2/3).
 - **qatarat min alnnadaa (قطرات من الندى)** — traducción árabe de referencia,
   v1.0, 05/11/2015, <https://www.romhacking.net/translations/2962/>. Crédito
   obligatorio por su labor de referencia en la traducción de este juego.
+- **LG30 / Team Delta Island** — versión francesa v0.9 (traducción, hack,
+  conversión y patcher; tablas y motor de subtítulos de cinemáticas), referencia
+  para los subtítulos ingleses de una futura v1.1.
 - **@migueljerico** — traducción al inglés, ingeniería inversa, parches,
   verificación y documentación.
 - **TECMO** — juego original *Captain Tsubasa* (Mega CD, 1994).
@@ -251,8 +236,7 @@ recursos pertenecen a **TECMO**.
 
 - Historial completo: **[CHANGELOG.md](CHANGELOG.md)**
 - Notas de publicación (RomHacking / RetroGameTalk): **[docs/PUBLICACION.md](docs/PUBLICACION.md)**
-- Verificación y regresiones: **[docs/REGRESIONES.md](docs/REGRESIONES.md)**
-- Outro: **[docs/OUTRO_42_EN.md](docs/OUTRO_42_EN.md)**
+- Subtítulos pendientes (v1.1): **[docs/SUBTITULOS_PENDIENTES.md](docs/SUBTITULOS_PENDIENTES.md)**
 - Licencia: **MIT** (ver [LICENSE](LICENSE)). El juego original y sus recursos
   pertenecen a **TECMO**. Este repositorio distribuye el parche de traducción,
   documentación y material gráfico; la imagen completa ya parcheada se ofrece en

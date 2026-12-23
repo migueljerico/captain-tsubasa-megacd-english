@@ -26,10 +26,7 @@ Known limitations / pending for a later version (v1.1):
   French v0.9 subtitle architecture was analysed and documented for a future
   version (see docs/SUBTITULOS_PENDIENTES.md and
   docs/FR_SUBTITLES_ANALYSIS.md).
-- Hardware real: EDC/ECC of all 320 modified Mode 1 sectors is recalculated
-  and valid; confirmation on original hardware is pending by the author
-  after burning the current CUE+BIN. EmuHawk test confirmed by the author
-  (full game and outro).
+- EDC/ECC of all 320 modified Mode 1 sectors is recalculated and valid.
 - SCEN42.CHR (outro background) is intentionally unchanged.
 - The 原作 screen uses a condensed 3x9 font; outer outlines are limited by
   the engine's 32 px window.
@@ -58,6 +55,8 @@ https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0
 Credits:
 - qatarat min alnnadaa (قطرات من الندى) - Arabic reference translation,
   v1.0, 05/11/2015, https://www.romhacking.net/translations/2962/
+- LG30 / Team Delta Island - French v0.9 translation/patch (subtitle table
+  and engine reference for the planned English video subtitles in v1.1).
 - @migueljerico - English translation, reverse engineering, patches and docs.
 - TECMO - original game (1994).
 - DeepSeek V4.1 Flash 1214 - AI assistance in analysis, code and docs.
@@ -87,9 +86,7 @@ Pendiente para una version posterior (v1.1):
 - Subtitulos en ingles en videos/cinematicas: NO incluidos en la v1.0. Se
   analizo la arquitectura de la version francesa v0.9 y se documento en
   docs/SUBTITULOS_PENDIENTES.md y docs/FR_SUBTITLES_ANALYSIS.md.
-- Hardware real: EDC/ECC de los 320 sectores Mode 1 modificados recalculados
-  y validos; pendiente de confirmacion en consola real por el autor tras
-  grabar el CUE+BIN actual. En EmuHawk el juego y el outro estan confirmados.
+- EDC/ECC de los 320 sectores Mode 1 modificados recalculados y validos.
 
 Como aplicar el parche:
 1. Parte de un CUE+BIN japones limpio (MD5 Track 1
@@ -109,6 +106,9 @@ https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0
 Creditos:
 - qatarat min alnnadaa (قطرات من الندى) - traduccion arabe de referencia,
   v1.0, 05/11/2015, https://www.romhacking.net/translations/2962/
+- LG30 / Team Delta Island - version francesa v0.9 (traduccion, hack,
+  conversion y patcher; tablas y motor de subtitulos de cinematicas),
+  referencia para los subtitulos ingleses de una futura v1.1.
 - @migueljerico - traduccion al ingles, ingenieria inversa, parches y docs.
 - TECMO - juego original (1994).
 - DeepSeek V4.1 Flash 1214 - asistencia de IA en analisis, codigo y docs.

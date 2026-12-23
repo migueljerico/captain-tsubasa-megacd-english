@@ -39,15 +39,16 @@ a otro alojamiento.
 > video bug from previous builds is fixed with a deduplicated OP19 handler, and
 > EDC/ECC is recalculated for all 320 modified Mode 1 sectors. The patch applies
 > to the clean Japanese Track 1 only; audio tracks 2 and 3 are kept untouched
-> (use the CUE+BIN release). Confirmed working in EmuHawk (full game and outro).
-> Hardware real confirmation is pending by the author after burning the
-> corrected CUE+BIN. English subtitles for video cutscenes are planned for a
-> later version (v1.1) and are not included in v1.0.
+> (use the CUE+BIN release). English subtitles for video cutscenes are planned
+> for a later version (v1.1) and are not included in v1.0.
 
 ### Credits
 
 - **qatarat min alnnadaa (قطرات من الندى)** — Arabic reference translation,
   v1.0, 05/11/2015, <https://www.romhacking.net/translations/2962/>
+- **LG30 / Team Delta Island** — French v0.9 translation, hack, conversion
+  and patcher (subtitle tables and engine reference for the planned English
+  video subtitles in a future v1.1).
 - **@migueljerico** — English translation, reverse engineering, patches,
   verification and documentation.
 - **TECMO** — original game (Mega CD, 1994).
@@ -58,7 +59,6 @@ a otro alojamiento.
 
 - `docs/screen_roster_logo.png` — ROSTER logo and team lineup (EmuHawk)
 - `docs/screen_match_came.png` — match commentary (EmuHawk)
-- `docs/title_logo.png` — title logo before/after (render)
 - `docs/preload_screens.png` — loading screens (render)
 - `docs/shotbg_art.png` — SHOT_BG art overlays (render)
 - `docs/outro_b66.png` — ending credits (render)
@@ -69,9 +69,6 @@ a otro alojamiento.
 - **Video cutscene subtitles:** not included in v1.0; pending for a future
   v1.1 using the analysed French v0.9 architecture (`SUBT` tables + SSTART
   engine).
-- **Hardware real:** EDC/ECC fixed for all 320 modified Mode 1 sectors
-  (previous builds had invalid EDC/ECC, causing failures only on real
-  hardware). EmuHawk confirmed; hardware confirmation pending after burning.
 - `SCEN42.CHR` outro background is intentionally unchanged.
 - The 原作 screen uses a condensed 3×9 font; outer outlines are limited by the
   engine's 32 px window.
@@ -120,8 +117,6 @@ Non-official English translation of [i]Captain Tsubasa[/i] for Sega Mega CD / Se
 
 [b]Status / known limitations[/b]
 [list]
-[*]Tested in EmuHawk: full game and outro confirmed working by the author.
-[*]Real hardware: EDC/ECC fixed (previous builds had invalid EDC/ECC); author will confirm after burning the corrected CUE+BIN.
 [*]English subtitles for video cutscenes are [b]not included in v1.0[/b]; planned for a future v1.1 (French v0.9 subtitle architecture analysed and documented).
 [*]SCEN42.CHR outro background intentionally unchanged; 原作 screen uses a condensed 3×9 font limited by the engine's 32 px window.
 [/list]
@@ -129,6 +124,7 @@ Non-official English translation of [i]Captain Tsubasa[/i] for Sega Mega CD / Se
 [b]Credits[/b]
 [list]
 [*][b]qatarat min alnnadaa (قطرات من الندى)[/b] — Arabic reference translation, v1.0, 05/11/2015, https://www.romhacking.net/translations/2962/
+[*][b]LG30 / Team Delta Island[/b] — French v0.9 translation/patch (subtitle tables and engine reference for the planned English video subtitles in a future v1.1).
 [*][b]@migueljerico[/b] — English translation, reverse engineering, patches, verification and documentation.
 [*][b]TECMO[/b] — original game (1994).
 [*][b]DeepSeek V4.1 Flash 1214[/b] — AI assistance in analysis, code, verification and documentation.
