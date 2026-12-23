@@ -119,9 +119,9 @@ verificación offline contra los datos reales del disco:
 
 ### En juego (EmuHawk)
 
-| ROSTER: logo y listado de equipo | Comentario de partido |
-| :---: | :---: |
-| ![ROSTER](docs/screen_roster_logo.png) | ![SAKAI CAME](docs/screen_match_came.png) |
+| Comentario de partido |
+| :---: |
+| ![SAKAI CAME](docs/screen_match_came.png) |
 
 ### Copyright
 
@@ -149,7 +149,7 @@ verificación offline contra los datos reales del disco:
 | :---: |
 | ![Outro 3](docs/outro_b68.png) |
 
-> Las capturas «En juego» son capturas reales de EmuHawk del build con el
+> La captura «En juego» es una captura real de EmuHawk del build con el
 > contenido final; los renders de copyright/precargas/arte/outro están
 > verificados contra los datos del disco.
 
