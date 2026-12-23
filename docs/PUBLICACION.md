@@ -174,9 +174,9 @@ Download patch
 
 ## Download
 
-- **Full pre-patched CUE+BIN (ZIP, Mega):**
+- **Full pre-patched CUE+BIN (RAR, Mega):**
   https://mega.nz/file/jDJTDD5D#mziwI829bnpbySKG_5qO8Zte3U-IqSAg67Yi04Xg-ZE
-- **ZIP MD5:** bb590cd37ef264cc0b9ac9a41d732cee (106,010,376 B; CUE + Track 1/2/3)
+- **RAR MD5:** 342ec608648fb25b04b479eeeba57cdd (83,234,504 B; CUE + Track 1/2/3)
 - **Track 1 MD5 (patched):** 00049706713634e7b008ef025082723d
 - **CUE MD5:** d2183a67202d1412c156821469890c4a
 - **xdelta patch (GitHub):**
@@ -239,8 +239,8 @@ Source and xdelta patch: https://github.com/migueljerico/captain-tsubasa-megacd-
 Hi! This thread is a complete English translation of Captain Tsubasa
 (Sega Mega CD / Sega CD), v1.0, AI-assisted with human review and verification.
 
-Could it be added to the repo? Full CUE+BIN ZIP MD5:
-bb590cd37ef264cc0b9ac9a41d732cee (106,010,376 B). The xdelta patch is also on
+Could it be added to the repo? Full CUE+BIN RAR MD5:
+342ec608648fb25b04b479eeeba57cdd (83,234,504 B). The xdelta patch is also on
 GitHub and ROMhacking.net (translations/8468).
 ```
 
