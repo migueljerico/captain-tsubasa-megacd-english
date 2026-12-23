@@ -1,7 +1,8 @@
 # Notas de publicación — v1.0 (23/12/2026)
 
 Repositorio GitHub: <https://github.com/migueljerico/captain-tsubasa-megacd-english>  
-Release: <https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0>
+Release: <https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0>  
+RomHacking.net: <https://www.romhacking.net/translations/8468/> (publicada)
 
 Este documento reúne los textos y datos listos para pegar en **RomHacking.net**
 y **RetroGameTalk**. Ajusta los enlaces de descarga si subes la imagen completa
@@ -123,7 +124,10 @@ AI assistance: This fan translation was developed with AI assistance (DeepSeek V
 
 ## 2. RetroGameTalk — Thread
 
-**Title:** Captain Tsubasa (Sega Mega CD) — English Translation v1.0
+**Sección:** *Fan Made Projects & Releases > Fan Translations > AI Assisted*
+(la misma que se usó para el hilo de PES GameCube).
+
+**Title:** `[Sega CD] Captain Tsubasa (English 1.0)`
 
 **BBCode body:**
 
@@ -132,7 +136,11 @@ AI assistance: This fan translation was developed with AI assistance (DeepSeek V
 
 Non-official English translation of [i]Captain Tsubasa[/i] for Sega Mega CD / Sega CD.
 
+[img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/title_screen.png[/img]
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/screen_match_came.png[/img]
+[img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/copyright_after.png[/img]
+[img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/state8_collage.png[/img]
+[img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/outro_page1.png[/img]
 
 [b]What is translated[/b]
 [list]
@@ -147,8 +155,9 @@ Non-official English translation of [i]Captain Tsubasa[/i] for Sega Mega CD / Se
 
 [b]Downloads[/b]
 [list]
-[*][url=https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0]GitHub Release v1.0[/url] — xdelta patch, CUE and pre-patched CUE+BIN image.
+[*][url=https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0]GitHub Release v1.0[/url] — xdelta patch, CUE and pre-patched CUE+BIN image (ZIP, 106 MB, MD5 [code]bb590cd37ef264cc0b9ac9a41d732cee[/code]).
 [*][url=https://github.com/migueljerico/captain-tsubasa-megacd-english]GitHub repository[/url] — README, changelog, docs and screenshots.
+[*][url=https://www.romhacking.net/translations/8468/]ROMhacking.net entry[/url] — approved translation entry (download the xdelta patch).
 [/list]
 
 [b]How to patch[/b]

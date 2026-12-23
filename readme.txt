@@ -49,6 +49,9 @@ How to patch:
    CUE MD5: d2183a67202d1412c156821469890c4a
    Patch MD5: 25f22d1a56d2c86d6f12778bd3309a94
 
+Repository: https://github.com/migueljerico/captain-tsubasa-megacd-english
+RomHacking.net entry: https://www.romhacking.net/translations/8468/
+
 A pre-patched CUE+BIN image is also available in the GitHub Releases assets:
 https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0
 

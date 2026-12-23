@@ -18,6 +18,7 @@
 > 🎮 **Juego:** Captain Tsubasa (Mega CD, TECMO 1994, `GM T-36014`)
 > 💾 **Formato:** xdelta sobre `(Japan) (Track 1).bin` + pistas de audio originales (CUE+BIN)
 > 🎯 **Estado:** **v1.0 publicada**
+> 📰 **Publicado en:** [ROMhacking.net](https://www.romhacking.net/translations/8468/)
 > 📦 **Descargas:** [GitHub Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0) — parche xdelta, CUE e imagen completa ya parcheada
 
 ---
@@ -254,6 +255,7 @@ recursos pertenecen a **TECMO**.
 ## 📄 Changelog y licencia
 
 - Historial completo: **[CHANGELOG.md](CHANGELOG.md)**
+- Ficha en RomHacking.net: **[translations/8468](https://www.romhacking.net/translations/8468/)**
 - Notas de publicación (RomHacking / RetroGameTalk): **[docs/PUBLICACION.md](docs/PUBLICACION.md)**
 - Subtítulos pendientes (v1.1): **[docs/SUBTITULOS_PENDIENTES.md](docs/SUBTITULOS_PENDIENTES.md)**
 - Licencia: **MIT** (ver [LICENSE](LICENSE)). El juego original y sus recursos

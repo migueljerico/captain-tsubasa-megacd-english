@@ -13,6 +13,7 @@ All notable changes to the Captain Tsubasa (Mega CD) English translation.
   - xdelta patch `CaptainTsubasa_MegaCD_english_v1.0.xdelta`: MD5 `25f22d1a56d2c86d6f12778bd3309a94` (130,230 B)
 - Full pre-patched CUE+BIN image available as release asset:
   `Captain Tsubasa (English 1.0) (Mega CD).zip` — MD5 `bb590cd37ef264cc0b9ac9a41d732cee` (see release assets).
+- **Published on RomHacking.net:** <https://www.romhacking.net/translations/8468/> (approved 23/12/2026).
 
 ### Translation
 
