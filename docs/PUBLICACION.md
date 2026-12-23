@@ -124,65 +124,132 @@ AI assistance: This fan translation was developed with AI assistance (DeepSeek V
 
 ## 2. RetroGameTalk — Thread
 
-**Sección:** *Fan Made Projects & Releases > Fan Translations > AI Assisted*
-(la misma que se usó para el hilo de PES GameCube).
+**Sección:** *Fan Made Projects & Releases > Fan Translations*  
+**Prefijo recomendado:** `AI Assisted` (el mismo foro tiene prefijos `AI Assisted`, `MTL` y `AI + MTL`; usar `AI Assisted` si no se quiere etiquetar como MTL puro).
 
-**Title:** `[Sega CD] Captain Tsubasa (English 1.0)`
+**Thread title:** `[Sega CD] Captain Tsubasa (English 1.0)`  
+(**Display title con prefijo:** `AI Assisted [Sega CD] Captain Tsubasa (English 1.0)`)
 
-**BBCode body:**
+**Thread fields:**
+
+| Campo | Valor |
+| :--- | :--- |
+| Platform | Sega CD (Mega CD) |
+| Language | English |
+| Made by | migueljerico |
+| Source | https://github.com/migueljerico/captain-tsubasa-megacd-english |
+| AI / MTL | AI assisted (translation, code, tools and verification) |
+| Repo | Available on repo |
+| Initial Version | v1.0 |
+| Current Version | v1.0 |
+| Author | migueljerico |
+| Initial Date | 2026-12-23 |
+| Game | Captain Tsubasa (Japan) |
+
+### Post 1 — Message from the Author
+
+```text
+Full English translation of Captain Tsubasa for the Sega Mega CD / Sega CD
+(TECMO, 1994), built from the original Japanese release. The Arabic translation
+by qatarat min alnnadaa (v1.0) was used as a reference; the French v0.9 patch
+by LG30 / Team Delta Island was analysed as the reference for future English
+video subtitles.
+
+The whole game has been translated: story script (dialogues, match commentary
+and battle shouts), menus, options, help, match HUD, 672 player/team names,
+copyright screen, intro character cards, title logo/PUSH START, result labels,
+LEVEL UP, 9 loading screens, SHOT_BG art overlays, ROSTER logo, collage/state8
+and the ending credits (outro, 49 OP19 calls). The outro video is fixed with a
+deduplicated OP19 handler that preserves the original 0x1000-byte DMA strip,
+and EDC/ECC was recalculated and validated for all 320 modified Mode 1 sectors.
+The patch was verified byte by byte against the clean Japanese Track 1 and
+tested in-game.
+
+How to patch:
+⚠ Apply the xdelta patch to the original Japanese Track 1 BIN
+(MD5: 0b855e1f4d00e679e9d138c3e803ad15 / SHA-1:
+F2D3094E34D1492066F7AE5A08E22675C9064BD8 / CRC32: BFB3238B).
+
+Download patch
+
+## Download
+
+- **Full pre-patched CUE+BIN (ZIP, GitHub):**
+  https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/download/v1.0/Captain.Tsubasa.English.1.0.Mega.CD.zip
+- **ZIP MD5:** bb590cd37ef264cc0b9ac9a41d732cee (106,010,376 B; CUE + Track 1/2/3)
+- **Track 1 MD5 (patched):** 00049706713634e7b008ef025082723d
+- **CUE MD5:** d2183a67202d1412c156821469890c4a
+- **xdelta patch (GitHub):**
+  https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0
+- **ROMhacking.net entry:** https://www.romhacking.net/translations/8468/
+
+The CUE+BIN is already patched (v1.0). If you prefer to patch your own copy,
+apply the xdelta to the clean Japanese Track 1 BIN with Delta Patcher or
+xdelta3; keep/rename the original Track 2/3 (byte-identical original audio)
+and use the included Captain Tsubasa (English 1.0).cue.
+
+💾 Game Files & Data Processing Overview
+
+The patch required reverse-engineering the Mega CD disc files, script engine
+and graphics pipeline, always keeping the original slots and palette
+constraints.
+
+- SSTART / MSTART: menus, HUD, string pools, text renderer and OP08/OP19 handlers.
+- ALL_DATA / ALL_DAT2: full story script, match commentary, battle shouts and result text.
+- ALL_PSD: 672 active player/team names romanized to 6 letters.
+- CNM_ALL blocks 66/67/68 + KANJI/KANJI2: ending credits roll in 49 OP19 calls, new ASCII glyphs in free slots.
+- OP19 deduplication: new 68k handler in SSTART zero free space (JMP 0xDA50 → 0x13F50; 256-byte table at 0x14100), max 22 unique glyphs/call in the original 32-slot/0x1000-byte DMA strip.
+- USUAL0/1/2 + MSTART: Q/Z/I/W on safe tiles (table 1 flat, table 2 board D/0 + fill E + shadow F), apostrophe, 1/2/H.
+- SSTART/COMSEL: menu screens, HUD labels, result labels, ROSTER logo routines.
+- SHOT_BG: 9 loading screens, collage/state8 subtitle, art overlays (blocks 2–7, 10, 36, 37), copyright and title/PUSH START logo.
+- MT_FACE: ROSTER logo 80×24 (10×3 tiles) + CAPTAIN TSUBASA subtitle in free tiles (54 tiles).
+- SCEN00.CHR: intro character cards and PUSH START subtitle.
+- EDC/ECC Mode 1: own implementation of EDC (CRC-32 poly 0xD8018001) and ECC P/Q; 320 modified Mode 1 sectors recalculated and validated.
+- Offline verification: Python tools, a minimal 68k interpreter for the OP19 handler (49 calls), and a full-disc verifier (174 ISO files, 14 patched, SCEN42 intact).
+
+✅ Translation status: 100% of text and names
+
+- Story script/dialogues/commentary/shouts: complete.
+- Menus, options, help, confirmations and HUD: complete.
+- Player/team names: 672 active names.
+- Copyright, intro cards, title/PUSH START: translated.
+- Loading screens, SHOT_BG art, ROSTER logo, collage/state8: translated.
+- Ending credits/outro: 49 OP19 calls; video fixed.
+- Patch: 14 ISO files modified; 320 Mode 1 sectors with valid EDC/ECC; 0 invalid sectors in Track 1.
+
+Left as is / known limitations:
+
+- English subtitles for video cutscenes are not included in v1.0; planned for a future v1.1 using the analysed French v0.9 architecture (SUBT tables in CNM blocks 1–65 + SSTART engine, 1,057 entries).
+- SCEN42.CHR outro background is intentionally unchanged (Japanese 医務室 sign, newspaper and arm artwork).
+- The 原作 screen uses a condensed 3×9 font; outer outlines are limited by the engine's 32 px window.
+
+Credits:
+qatarat min alnnadaa (قطرات من الندى) (Arabic reference translation, v1.0, 05/11/2015, https://www.romhacking.net/translations/2962/), LG30 / Team Delta Island (French v0.9 translation/patch, subtitle architecture reference for future English subtitles), @migueljerico (English translation, reverse engineering, patches and research), TECMO (original game).
+
+AI assistance:
+DeepSeek V4.1 Flash 1214 (analysis, translation assistance, code, verification and documentation) under human direction, with offline verification and byte-level checks of every patch.
+
+Also on ROMhacking.net: https://www.romhacking.net/translations/8468/
+Source and xdelta patch: https://github.com/migueljerico/captain-tsubasa-megacd-english
+```
+
+### Post 2 — Reply asking for repo inclusion (merged post)
+
+```text
+Hi! This thread is a complete English translation of Captain Tsubasa
+(Sega Mega CD / Sega CD), v1.0, AI-assisted with human review and verification.
+
+Could it be added to the repo? Full CUE+BIN ZIP MD5:
+bb590cd37ef264cc0b9ac9a41d732cee (106,010,376 B). The xdelta patch is also on
+GitHub and ROMhacking.net (translations/8468).
+```
+
+### Imágenes para el hilo (URLs raw verificadas, 256×224)
 
 ```bbcode
-[b]Captain Tsubasa (Sega Mega CD, TECMO 1994) — English Translation v1.0[/b]
-
-Non-official English translation of [i]Captain Tsubasa[/i] for Sega Mega CD / Sega CD.
-
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/title_screen.png[/img]
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/screen_match_came.png[/img]
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/copyright_after.png[/img]
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/state8_collage.png[/img]
 [img]https://raw.githubusercontent.com/migueljerico/captain-tsubasa-megacd-english/main/docs/outro_page1.png[/img]
-
-[b]What is translated[/b]
-[list]
-[*]Copyright screen, intro character cards, title/PUSH START subtitle.
-[*]Menus, options, help, confirmations and HUD.
-[*]Player and team names (ALL_PSD, 672 active names).
-[*]Full game script (ALL_DATA/ALL_DAT2): story, commentary and shouts.
-[*]Match result labels (GOALS), LEVEL UP, 9 loading screens, SHOT_BG art overlays, ROSTER logo, collage/state8 and ending credits (outro, 49 OP19 calls).
-[*]Outro video fixed with a deduplicated OP19 handler (original 0x1000-byte DMA strip preserved).
-[*]EDC/ECC recalculated and valid on all 320 modified Mode 1 sectors.
-[/list]
-
-[b]Downloads[/b]
-[list]
-[*][url=https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0]GitHub Release v1.0[/url] — xdelta patch, CUE and pre-patched CUE+BIN image (ZIP, 106 MB, MD5 [code]bb590cd37ef264cc0b9ac9a41d732cee[/code]).
-[*][url=https://github.com/migueljerico/captain-tsubasa-megacd-english]GitHub repository[/url] — README, changelog, docs and screenshots.
-[*][url=https://www.romhacking.net/translations/8468/]ROMhacking.net entry[/url] — approved translation entry (download the xdelta patch).
-[/list]
-
-[b]How to patch[/b]
-[list=1]
-[*]Use a clean Japanese CUE+BIN dump: Track 1 MD5 [code]0b855e1f4d00e679e9d138c3e803ad15[/code].
-[*]Apply [code]CaptainTsubasa_MegaCD_english_v1.0.xdelta[/code] to Track 1 with Delta Patcher or xdelta3:
-[code]xdelta3 -d -s "Captain Tsubasa (Japan) (Track 1).bin" "CaptainTsubasa_MegaCD_english_v1.0.xdelta" "Captain Tsubasa (English 1.0) (Track 1).bin"[/code]
-[*]Keep original Track 2/3 (byte-identical audio) with the included CUE [code]Captain Tsubasa (English 1.0).cue[/code].
-[*]Verify Track 1 MD5: [code]00049706713634e7b008ef025082723d[/code] — CUE MD5: [code]d2183a67202d1412c156821469890c4a[/code] — Patch MD5: [code]25f22d1a56d2c86d6f12778bd3309a94[/code].
-[/list]
-
-[b]Status / known limitations[/b]
-[list]
-[*]English subtitles for video cutscenes are [b]not included in v1.0[/b]; planned for a future v1.1 (French v0.9 subtitle architecture analysed and documented).
-[*]SCEN42.CHR outro background intentionally unchanged; 原作 screen uses a condensed 3×9 font limited by the engine's 32 px window.
-[/list]
-
-[b]Credits[/b]
-[list]
-[*][b]qatarat min alnnadaa (قطرات من الندى)[/b] — Arabic reference translation, v1.0, 05/11/2015, https://www.romhacking.net/translations/2962/
-[*][b]LG30 / Team Delta Island[/b] — French v0.9 translation/patch (subtitle tables and engine reference for the planned English video subtitles in a future v1.1).
-[*][b]@migueljerico[/b] — English translation, reverse engineering, patches, verification and documentation.
-[*][b]TECMO[/b] — original game (1994).
-[*][b]DeepSeek V4.1 Flash 1214[/b] — AI assistance in analysis, code, verification and documentation.
-[/list]
-
-Non-commercial fan translation. The original game and its assets belong to TECMO. If you own the original disc, applying the xdelta patch to your own clean dump is the recommended way to play.
 ```
