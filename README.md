@@ -136,6 +136,12 @@ verificación offline contra los datos reales del disco:
 | :---: |
 | ![SAKAI CAME](docs/screen_match_came.png) |
 
+### Subt?tulos en cinem?ticas (v1.1)
+
+| Pr?logo | Escena |
+| :---: | :---: |
+| ![Subt?tulo en el pr?logo](docs/screen_subtitle_prologue.png) | ![Subt?tulo en escena](docs/screen_subtitle_scene.png) |
+
 ### Copyright
 
 | Copyright antes | Copyright después |
