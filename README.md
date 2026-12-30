@@ -81,7 +81,7 @@ asset en [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-engli
 
 ### English subtitles (v1.1)
 
-English subtitles are included for cutscenes/cinematics (CNM blocks 1?65:
+English subtitles are included for cutscenes/cinematics (CNM blocks 1–65:
 53 blocks, 1,057 entries, 1,932 records) and the 8 spoken narration lines of
 the intro (CNM block 0). The subtitle engine is based on the French v0.9
 architecture by LG30 / Team Delta Island and was adapted to English with a
