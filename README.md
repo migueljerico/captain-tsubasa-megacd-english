@@ -79,6 +79,17 @@ asset en [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-engli
 | Audio | ✅ Pistas 2 y 3 originales sin modificar (CUE+BIN) |
 | Subtítulos en vídeos/cinemáticas e intro | ✅ **Incluidos en v1.1** (motores SSTART/MSTART; 53 bloques CNM, 1932 registros + 8 líneas de intro) |
 
+### English subtitles (v1.1)
+
+English subtitles are included for cutscenes/cinematics (CNM blocks 1?65:
+53 blocks, 1,057 entries, 1,932 records) and the 8 spoken narration lines of
+the intro (CNM block 0). The subtitle engine is based on the French v0.9
+architecture by LG30 / Team Delta Island and was adapted to English with a
+Main-CPU glyph generator in MSTART. Intro cast/credit cards remain translated
+in the scene glyphs and are not subtitled.
+
+Technical details and credits: [docs/SUBTITLES_EN.md](docs/SUBTITLES_EN.md).
+
 ### Logo del título y PUSH START
 
 El logo japonés original del juego no lleva subtítulo en inglés. Para la
