@@ -2,13 +2,13 @@
 
 ![Mega CD](https://img.shields.io/badge/Mega%20CD-T--36014-6E4CFF?style=for-the-badge&logo=sega&logoColor=white)
 ![Idioma](https://img.shields.io/badge/Idioma-Ingl%C3%A9s-1F6FEB?style=for-the-badge&logo=googletranslate&logoColor=white)
-![Versión](https://img.shields.io/badge/Versi%C3%B3n-1.0-blue?style=for-the-badge&logo=git&logoColor=white)
+![Versión](https://img.shields.io/badge/Versi%C3%B3n-1.1-blue?style=for-the-badge&logo=git&logoColor=white)
 ![Formato](https://img.shields.io/badge/Parche-xdelta-orange?style=for-the-badge&logo=databricks&logoColor=white)
 ![Estado](https://img.shields.io/badge/Estado-Publicada-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)
 ![Licencia](https://img.shields.io/badge/Licencia-MIT-yellow?style=for-the-badge&logo=open-source-initiative&logoColor=white)
 
-![Track 1](https://img.shields.io/badge/Track%201%20final-00049706-8957e5?style=for-the-badge&logo=archive&logoColor=white)
-![xdelta](https://img.shields.io/badge/xdelta-130%20KB-2ea043?style=for-the-badge&logo=gitdiff&logoColor=white)
+![Track 1](https://img.shields.io/badge/Track%201%20final-a2caaea5-8957e5?style=for-the-badge&logo=archive&logoColor=white)
+![xdelta](https://img.shields.io/badge/xdelta-193%20KB-2ea043?style=for-the-badge&logo=gitdiff&logoColor=white)
 ![Verificado](https://img.shields.io/badge/Parche-MATCH-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)
 ![IA](https://img.shields.io/badge/IA-DeepSeek%20V4.1%20Flash%201214-412991?style=for-the-badge&logo=openai&logoColor=white)
 
@@ -17,9 +17,9 @@
 
 > 🎮 **Juego:** Captain Tsubasa (Mega CD, TECMO 1994, `GM T-36014`)
 > 💾 **Formato:** xdelta sobre `(Japan) (Track 1).bin` + pistas de audio originales (CUE+BIN)
-> 🎯 **Estado:** **v1.0 publicada**
+> 🎯 **Estado:** **v1.1 publicada (30/12/2026)** — v1.0 sigue disponible en su release histórico
 > 📰 **Publicado en:** [ROMhacking.net](https://www.romhacking.net/translations/8468/)
-> 📦 **Descargas:** [GitHub Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0) — parche xdelta, CUE e imagen completa ya parcheada
+> 📦 **Descargas:** [GitHub Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.1) — parche xdelta, CUE e imagen completa ya parcheada
 
 ---
 
@@ -43,17 +43,18 @@
 Este proyecto traduce al inglés **Captain Tsubasa** de Mega CD (TECMO, 1994): la
 intro, las tarjetas de personajes, el copyright, los menús, el guion completo
 del juego (diálogos, comentarios y gritos), los nombres, el HUD, las pantallas
-de precarga y los créditos finales (outro).
+de precarga, los subtítulos de cinemáticas e intro, y los créditos finales
+(outro).
 
 El parche **no incluye el juego original**: se aplica sobre una copia limpia del
 Track 1 japonés. Las pistas 2 y 3 (audio) no se modifican y se conservan del
 disco original. La versión completa ya parcheada (CUE+BIN) está disponible como
-asset en [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0).
+asset en [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.1).
 
-> ⚠️ **Subtítulos en vídeos/cinemáticas:** no están incluidos en la v1.0; quedan
-> documentados como pendientes para una versión posterior (v1.1). Ver
-> [Limitaciones conocidas](#-limitaciones-conocidas-y-pendientes) y
-> [docs/SUBTITULOS_PENDIENTES.md](docs/SUBTITULOS_PENDIENTES.md).
+> ✅ **Subtítulos en vídeos/cinemáticas incluidos en v1.1:** cinemáticas
+> (CNM bloques 1–65) e intro hablada (CNM bloque 0), con motor de subtítulos
+> reubicado en `SSTART` y generador de glifos en `MSTART`. Ver
+> [Características](#-características) y [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
@@ -76,7 +77,7 @@ asset en [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-engli
 | Outro / créditos finales (bloques CNM 66/67/68) | ✅ 49 llamadas OP19 traducidas + vídeo corregido (handler OP19 deduplicado) |
 | EDC/ECC de los sectores Mode 1 modificados | ✅ 320 sectores recalculados y validados |
 | Audio | ✅ Pistas 2 y 3 originales sin modificar (CUE+BIN) |
-| Subtítulos en vídeos/cinemáticas | ⏳ **Pendiente para v1.1** (ver notas) |
+| Subtítulos en vídeos/cinemáticas e intro | ✅ **Incluidos en v1.1** (motores SSTART/MSTART; 53 bloques CNM, 1932 registros + 8 líneas de intro) |
 
 ### Logo del título y PUSH START
 
@@ -111,7 +112,7 @@ verificación offline contra los datos reales del disco:
 | **Fuentes y glifos** | Fuente ASCII 8×16 con tinta `0xE`/`0xF`/`0xA`; glifos nuevos en slots libres de `KANJI`/`KANJI2`; Q/Z/I/W en tiles seguros de `USUAL0`/`MSTART`. |
 | **Outro** | Handler `OP19` deduplicado en zona cero de `SSTART` (`JMP 0xDA50`→`0x13F50`): máximo 22 glifos únicos por llamada en un strip de 32 slots y DMA original de `0x1000` B. |
 | **Mini-intérprete 68k** | Ejecución offline del código real del handler sobre las 49 llamadas OP19 para validar buffer, tilemap y flags. |
-| **EDC/ECC Mode 1** | Implementación propia (`0xD8018001` + ECC P/Q) para recalcular y validar los 320 sectores Mode 1 que difieren del Track 1 japonés original. |
+| **EDC/ECC Mode 1** | Implementación propia (`0xD8018001` + ECC P/Q) para recalcular y validar los sectores Mode 1 modificados (425 verificados; 320 difieren del Track 1 japonés original). |
 | **xdelta3** | Generación y verificación del parche contra el Track 1 japonés limpio, con comprobación MD5 de la salida. |
 
 ---
@@ -166,21 +167,21 @@ verificación offline contra los datos reales del disco:
      `ce8ec0d0d9bc0eba31e13e6f4b79a17a`
    - `Captain Tsubasa (Japan) (Track 3).bin` — MD5
      `8bb95c9482f9e8d61ecf8bfb8bb5f1f9`
-2. Aplica **`CaptainTsubasa_MegaCD_english_v1.0.xdelta`** al Track 1 japonés:
+2. Aplica **`CaptainTsubasa_MegaCD_english_v1.1.xdelta`** al Track 1 japonés:
    - Con **Delta Patcher** (u otra herramienta xdelta3): archivo original =
      `(Japan) (Track 1).bin`, parche = `.xdelta`, salida =
-     `(English 1.0) (Track 1).bin`.
+     `(English 1.1) (Track 1).bin`.
    - O por línea de comandos:
      ```bat
      xdelta3 -d -s "Captain Tsubasa (Japan) (Track 1).bin" ^
-       "CaptainTsubasa_MegaCD_english_v1.0.xdelta" ^
-       "Captain Tsubasa (English 1.0) (Track 1).bin"
+       "CaptainTsubasa_MegaCD_english_v1.1.xdelta" ^
+       "Captain Tsubasa (English 1.1) (Track 1).bin"
      ```
 3. Copia las pistas 2 y 3 originales con los nombres que espera el CUE incluido
-   (`Captain Tsubasa (English 1.0) (Track 2).bin` y
-   `Captain Tsubasa (English 1.0) (Track 3).bin`). Son copias byte a byte del
+   (`Captain Tsubasa (English 1.1) (Track 2).bin` y
+   `Captain Tsubasa (English 1.1) (Track 3).bin`). Son copias byte a byte del
    audio japonés.
-4. Coloca el CUE **`Captain Tsubasa (English 1.0).cue`** junto a las tres pistas.
+4. Coloca el CUE **`Captain Tsubasa (English 1.1).cue`** junto a las tres pistas.
 5. Comprueba el MD5 del Track 1 resultante (ver [Verificación](#-verificación)).
 6. Carga el `.cue` en EmuHawk o graba el CUE+BIN en un CD-R para hardware real.
 
@@ -188,7 +189,7 @@ verificación offline contra los datos reales del disco:
 > Track 1 japonés limpio. El parche **solo** modifica el Track 1; las pistas de
 > audio no se tocan.
 
-También puedes descargar de [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.0)
+También puedes descargar de [Releases](https://github.com/migueljerico/captain-tsubasa-megacd-english/releases/tag/v1.1)
 el ZIP con la imagen completa ya parcheada (CUE + Track 1/2/3).
 
 ---
@@ -198,25 +199,20 @@ el ZIP con la imagen completa ya parcheada (CUE + Track 1/2/3).
 | Elemento | Valor |
 | :--- | :--- |
 | Track 1 japonés limpio (MD5) | `0b855e1f4d00e679e9d138c3e803ad15` |
-| **Track 1 parcheado (MD5)** | **`00049706713634e7b008ef025082723d`** |
-| **CUE English 1.0 (MD5)** | **`d2183a67202d1412c156821469890c4a`** (351 B) |
+| **Track 1 parcheado (MD5)** | **`a2caaea5413b32609736175482159dd3`** |
+| **CUE English 1.1 (MD5)** | **`aabf794d7497ad118835a2955d0927ba`** (374 B) |
 | Track 2 / Track 3 (MD5) | `ce8ec0d0d9bc0eba31e13e6f4b79a17a` / `8bb95c9482f9e8d61ecf8bfb8bb5f1f9` |
-| **Parche xdelta (MD5)** | **`25f22d1a56d2c86d6f12778bd3309a94`** (130.230 B) |
+| **Parche xdelta (MD5)** | **`40e65ef330d2b59862ff6bfc5e20d558`** (197.804 B) |
 | Comprobación del parche | **MATCH** (xdelta3 reproduce el Track 1 byte a byte) |
 | Ficheros ISO parcheados | 14 (de 174); `SCEN42.CHR` intacto |
-| Sectores Mode 1 con EDC/ECC recalculado | 320 (todos válidos; 0 inválidos en el Track 1) |
+| Sectores Mode 1 con EDC/ECC recalculado | 425 (todos válidos; 0 inválidos en el Track 1; 320 difieren del Track 1 japonés) |
 
 ---
 
 ## ⚠️ Limitaciones conocidas y pendientes
 
-- **Subtítulos en vídeos/cinemáticas — pendiente para v1.1.** La v1.0 no añade
-  subtítulos en inglés a los vídeos/cinemáticas; se conservan tal cual. Se
-  analizó la versión francesa v0.9 como referencia (tablas `SUBT` en bloques
-  CNM 1–65 y motor nuevo en `SSTART`, 1.057 entradas) y se documentó la
-  arquitectura para implementarla en una versión posterior. Ver
-  [docs/SUBTITULOS_PENDIENTES.md](docs/SUBTITULOS_PENDIENTES.md) y
-  [docs/FR_SUBTITLES_ANALYSIS.md](docs/FR_SUBTITLES_ANALYSIS.md).
+- **Subtítulos en vídeos/cinemáticas e intro:** incluidos en v1.1; los
+  créditos/cast de la intro siguen en glifos traducidos (no se subtitulan).
 - **Fondos originales del outro:** `SCEN42.CHR` se mantiene intacto por
   decisión del autor (letrero japonés `医務室`, periódico y dibujo del brazo).
 - **Pantalla `原作`:** fuente condensada 3×9 con T y A separadas; los contornos
@@ -230,8 +226,8 @@ el ZIP con la imagen completa ya parcheada (CUE + Track 1/2/3).
   v1.0, 05/11/2015, <https://www.romhacking.net/translations/2962/>. Crédito
   obligatorio por su labor de referencia en la traducción de este juego.
 - **LG30 / Team Delta Island** — versión francesa v0.9 (traducción, hack,
-  conversión y patcher; tablas y motor de subtítulos de cinemáticas), referencia
-  para los subtítulos ingleses de una futura v1.1.
+  conversión y patcher; tablas y motor de subtítulos de cinemáticas), base del
+  motor de subtítulos inglés de v1.1.
 - **@migueljerico** — traducción al inglés, ingeniería inversa, parches,
   verificación y documentación.
 - **TECMO** — juego original *Captain Tsubasa* (Mega CD, 1994).
@@ -257,7 +253,6 @@ recursos pertenecen a **TECMO**.
 - Historial completo: **[CHANGELOG.md](CHANGELOG.md)**
 - Ficha en RomHacking.net: **[translations/8468](https://www.romhacking.net/translations/8468/)**
 - Notas de publicación (RomHacking / RetroGameTalk): **[docs/PUBLICACION.md](docs/PUBLICACION.md)**
-- Subtítulos pendientes (v1.1): **[docs/SUBTITULOS_PENDIENTES.md](docs/SUBTITULOS_PENDIENTES.md)**
 - Licencia: **MIT** (ver [LICENSE](LICENSE)). El juego original y sus recursos
   pertenecen a **TECMO**. Este repositorio distribuye el parche de traducción,
   documentación y material gráfico; la imagen completa ya parcheada se ofrece en
